@@ -1,0 +1,1 @@
+The project is a hackpad or macropad designed to help me streamline my workflow when it comes to school work or my passion projects in my free time, This is the starter project for 'Project Blueprint' by HackClub and AMD
