@@ -23,3 +23,7 @@ PCB Rendered view (Front and Back)
 CAD view (Isometric) (Both case cover and casing itself)
 <img width="2174" height="1501" alt="Screenshot 2025-12-13 111206" src="https://github.com/user-attachments/assets/aa46d17c-6138-4c8a-8bf2-3b17736884a2" />
 <img width="2181" height="1498" alt="Screenshot 2025-12-13 111150" src="https://github.com/user-attachments/assets/a685d2d7-285c-4667-9b6c-f421c5578ef5" />
+
+
+Combined PCB and CAD file
+<img width="2879" height="1509" alt="Screenshot 2025-12-13 152401" src="https://github.com/user-attachments/assets/2f8f5302-391e-4783-9df1-d69c0e3b3aea" />
