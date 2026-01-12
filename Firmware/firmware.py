@@ -26,7 +26,7 @@ keyboard.matrix = KeysScanner(
 # Here you define the buttons corresponding to the pins
 # Will be changed and defined later after Macropad is built
 keyboard.keymap = [
-    [KC.NO, KC.NO, KC.NO, KC.NO, KC.NO, KC.NO, KC.NO, KC.NO]
+    [KC.F13, KC.F14, KC.F15, KC.F16, KC.F17, KC.F18, KC.RLD, KC.RESET]
 ]
 
 # Start kmk!
